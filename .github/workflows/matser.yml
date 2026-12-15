@@ -15,7 +15,8 @@ env:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # Python 3.9.12 is available on Ubuntu 24.04, but not on Ubuntu 26.04.
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v4 # 升级到较新的稳定版本
